@@ -243,5 +243,3 @@ graph LR
 <p align="center">
   Explored with ❤️ by Vikash KK
 </p>
-# imvikashkk
-# terraform
